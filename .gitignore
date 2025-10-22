@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.venv*/
+.venv.bak/
+.env
+.envrc
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Poetry
+poetry.toml
+poetry.yaml
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Mypy & Ruff
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+.dmypy/
+
+# Logs
+*.log
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store

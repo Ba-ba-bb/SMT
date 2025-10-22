@@ -1,0 +1,30 @@
+# Sample configuration for the SMT first-article verification tool.
+environment: development
+
+data_root: ./data
+logging_config_path: config/logging.yaml
+
+ingestion:
+  supported_formats: [csv, xlsx, json]
+  watch_directories: []
+  metadata_schema_path: null
+
+image_processing:
+  supported_formats: [png, jpeg, tiff]
+  default_resolution_dpi: 600
+  preprocessing_pipeline:
+    - normalize
+    - align
+    - binarize
+
+comparison:
+  strategy: structural
+  tolerance: 0.01
+  thresholds:
+    fiducial_alignment: 0.002
+    component_presence: 0.0
+
+reporting:
+  output_formats: [pdf, html]
+  template_directory: templates
+  delivery_targets: []
